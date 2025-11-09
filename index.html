@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GoTravel — Login</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient">
+
+  <main class="container d-flex align-items-center justify-content-center min-vh-100">
+    <div class="card auth-card p-4 shadow-sm">
+      <div class="text-center mb-3">
+        <div class="brand-circle mx-auto mb-2"><i class="bi bi-globe"></i></div>
+        <h2 class="h5 fw-semibold text-light">Welcome to GoTravel</h2>
+        <p class="small text-muted mb-0">Plan your next eco journey</p>
+      </div>
+
+      <form id="loginForm" novalidate>
+        <div class="mb-3">
+          <label class="form-label">Username</label>
+          <input type="text" id="username" class="form-control" placeholder="Enter username" required>
+        </div>
+
+        <div class="mb-3 position-relative">
+          <label class="form-label">Password</label>
+          <input type="password" id="password" class="form-control" placeholder="Enter password" required>
+          <button type="button" id="togglePwd" class="btn btn-sm btn-link position-absolute end-0 top-0 mt-4 me-2">
+            <i class="bi bi-eye text-light"></i>
+          </button>
+        </div>
+
+        <div class="d-grid">
+          <button type="submit" class="btn btn-primary">Login</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <!-- Login Success Modal -->
+  <div class="modal fade" id="loginSuccessModal" tabindex="-1">
+    <div class="modal-dialog modal-sm modal-dialog-centered">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-body text-center p-4">
+          <i class="bi bi-check-circle-fill display-5 text-success"></i>
+          <h5 class="mt-2">Login Successful</h5>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+  <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

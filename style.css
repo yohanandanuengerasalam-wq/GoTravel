@@ -1,0 +1,177 @@
+/* =========================================
+   GoTravel Earth Edition – Style Sheet
+   Inspired by earthy greens, charcoal, and ivory tones
+   ========================================= */
+
+/* ========== COLOR PALETTE ========== */
+:root {
+  --bg1: #141715;
+  --bg2: #272c27;
+  --surface: #394138;
+  --accent: #606e51;
+  --accent-light: #cfcfcf;  /* brighter accent for buttons/links */
+  --highlight: #6b7a5d;     /* slightly lighter highlight */
+  --text-main: #ffffff;      /* pure white for all main text */
+  --text-muted: #fafafa;     /* very light gray for secondary text */
+  --outline: #d0d0d0;        /* lighter outline for inputs */
+  --sun-glow: #f7edc6;       /* brighter beige accent */
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ========== GLOBAL ========== */
+body, html {
+  background-color: var(--bg1);
+  color: var(--text-main);
+  min-height: 100vh;
+  scroll-behavior: smooth;
+}
+
+.bg-gradient {
+  background: linear-gradient(180deg, rgba(20,23,21,0.3), rgba(39,44,39,0.3)),
+              url('login.jpg') no-repeat center center;
+  background-size: cover;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  .text-muted {
+  color: rgba(255, 255, 255, 0.85);
+}
+}
+
+/* ========== CARD STYLES ========== */
+.card {
+  background: var(--surface);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+  color: var(--text-main);
+}
+
+.auth-card {
+  max-width: 420px;
+  margin: auto;
+  background: linear-gradient(180deg, rgba(57,65,56,0.9), rgba(39,44,39,0.8));
+  border-radius: 18px;
+  color: var(--text-main);
+}
+
+/* ========== BUTTONS ========== */
+.btn-primary {
+  background: linear-gradient(90deg, var(--highlight), var(--accent));
+  border: none;
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, background 0.3s;
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(90deg, var(--accent), var(--highlight));
+}
+
+.btn-outline-secondary {
+  border: 1px solid var(--accent-light);
+  color: #ffffff;
+}
+.btn-outline-secondary:hover {
+  background: var(--accent-light);
+  color: var(--bg1);
+}
+
+/* ========== INPUTS ========== */
+.form-control,
+.form-select {
+  background: var(--bg2);
+  border: 1px solid var(--highlight);
+  color: #ffffff;
+  border-radius: 10px;
+}
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--sun-glow);
+  box-shadow: 0 0 0 0.25rem rgba(240,230,200,0.3);
+}
+
+/* ========== HEADER & FOOTER ========== */
+header, footer {
+  background-color: var(--bg1);
+  color: var(--text-muted);
+}
+
+footer {
+  border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+/* ========== HEADINGS & TEXT ========== */
+h1, h2, h3, h4, h5, h6 {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+p, label, small, span {
+  color: #fafafa;
+}
+
+/* ========== SPECIAL ELEMENTS ========== */
+.brand-circle {
+  width: 70px;
+  height: 70px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, var(--accent), var(--sun-glow));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--bg1);
+  font-size: 28px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+
+/* ========== CAROUSEL ========== */
+.carousel-item img {
+  height: 55vw;
+  object-fit: cover;
+  border-radius: 14px;
+}
+.carousel-caption {
+  background: rgba(20,23,21,0.55);
+  backdrop-filter: blur(6px);
+  border-radius: 8px;
+  padding: 1rem;
+  color: var(--text-main);
+}
+
+/* ========== GALLERY GRID ========== */
+.small-card img,
+.gallery-card img {
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* ========== BACKGROUND SECTIONS ========== */
+.booking-bg {
+  background: linear-gradient(rgba(20,23,21,0.5), rgba(39,44,39,0.5)),
+              url('map.jpg') no-repeat center center;
+  background-size: cover;
+  border-radius: 14px;
+  height: 400px; 
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+  color: #ffffff;
+  .text-muted {
+  color: rgba(255, 255, 255, 0.85);
+}
+} 
+/* ========== UTILITIES ========== */
+a {
+  color: var(--sun-glow);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--accent-light);
+}
+.text-success {
+  color: var(--sun-glow) !important;
+}

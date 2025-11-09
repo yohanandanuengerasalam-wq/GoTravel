@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GoTravel — Booking</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="booking-bg">
+
+  <header class="container py-3">
+    <div class="d-flex align-items-center justify-content-between">
+      <a href="home.html" data-ajax="false" class="text-decoration-none text-muted"><i class="bi bi-chevron-left"></i> Home</a>
+      <h2 class="h5 mb-0 fw-semibold text-light">Booking</h2>
+      <a href="gallery.html" data-ajax="false" class="text-decoration-none text-muted">Gallery</a>
+    </div>
+  </header>
+
+  <main class="container">
+
+<section class="booking-bg">
+</section>
+
+
+    <section class="card shadow-sm p-3">
+      <h3 class="h6 mb-3">Book Your Journey</h3>
+      <form id="bookingForm" class="row g-3 needs-validation" novalidate>
+        <div class="col-12">
+          <label class="form-label">Full name</label>
+          <input type="text" id="fullName" class="form-control" required>
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Destination</label>
+          <select id="destination" class="form-select" required>
+            <option value="">Choose...</option>
+            <option>Forest Escape</option>
+            <option>Mountain Retreat</option>
+            <option>River Adventure</option>
+          </select>
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Travelers</label>
+          <input type="number" id="travellers" class="form-control" min="1" value="1" required>
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Departure Date</label>
+          <input type="date" id="departDate" class="form-control" required>
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Return Date</label>
+          <input type="date" id="returnDate" class="form-control" required>
+        </div>
+
+        <div class="col-12">
+          <label class="form-label">Notes</label>
+          <textarea id="notes" class="form-control" rows="3" placeholder="Special requests"></textarea>
+        </div>
+
+        <div class="col-12 d-grid">
+          <button type="submit" class="btn btn-primary btn-lg">Confirm Booking</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="text-center small text-muted py-3">
+    Safe travels with GoTravel.
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
